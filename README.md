@@ -40,7 +40,7 @@ Confusion matrix on the validation set (rows are true labels):
 
 ## Following along
 
-[Open in Colab](https://colab.research.google.com/github/lewis-shearer/GDG_DevFest_Ireland_Workshop/blob/main/code.ipynb)
+[Open in Colab](https://colab.research.google.com/github/lewis-shearer/GDG_Ireland_Workshop/blob/main/code.ipynb)
 
 You need a Google account. You can also open it from Colab with File > Open notebook > GitHub and the repository link https://github.com/lewis-shearer/GDG_DevFest_Ireland_Workshop.
 
